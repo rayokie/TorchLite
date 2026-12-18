@@ -13,3 +13,5 @@ The GitHub Actions workflow builds a debug APK on pushes to the `main` branch. O
 
 ## Device notes
 Flashlight brightness adjustment is hardware- and firmware-dependent. Devices without supported torch-strength control use standard on/off mode.
+
+Build pipeline: Android SDK setup uses the runner's preinstalled command-line tools and installs only the required SDK packages.
